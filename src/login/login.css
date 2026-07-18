@@ -1,0 +1,80 @@
+.wrapper {
+    font-family: "Tahoma", "Geneva", sans-serif; /* The classic Windows XP/7 look */
+    background: #3a6ea5; /* Classic "Windows" Blue */
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px; /* Subtle grid pattern */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* The Glossy 2000s Container */
+.registration-box {
+    display: flex;
+    flex-direction: column;
+    width: 360px;
+    gap: 15px;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffffff 0%, #d1d9e0 100%);
+    border: 2px solid #004687;
+    border-radius: 8px;
+    box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.2); /* Hard "sticker" shadow */
+}
+
+/* Title with a "WordArt" vibe */
+.form-title {
+    color: #003366;
+    font-style: italic;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-shadow: 2px 2px #99ccff;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Glossy Input Fields */
+.form-input {
+    width: 100%;
+    background: #fff;
+    border: 2px solid #7f9db9; /* Classic XP input border */
+    padding: 8px;
+    box-sizing: border-box;
+    font-size: 13px;
+    outline: none;
+}
+
+.form-input:focus {
+    border-color: #ff9900; /* High contrast focus color */
+    background-color: #ffffee;
+}
+
+/* The "Aero" Glossy Button */
+.register-btn {
+    background: linear-gradient(to bottom, #4cb0f9 0%, #1e62d0 50%, #004687 51%, #1e62d0 100%);
+    color: white;
+    border: 1px solid #002e5b;
+    border-radius: 4px;
+    padding: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: inset 0px 1px 0px rgba(255,255,255,0.5);
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+.register-btn:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.register-btn:active {
+    transform: translateY(1px);
+    background: #004687;
+}
+#pswdNotM{
+    color:red;
+}

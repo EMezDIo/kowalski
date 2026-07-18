@@ -1,0 +1,24 @@
+<div class="wrapper">
+    <div class="registration-box">
+        <h2 class="form-title">Register</h2>
+
+        <div class="input-wrapper">
+            <input class="form-input" #username placeholder="Username" type="text" name="usrname">
+        </div>
+
+        <div class="input-wrapper">
+            <input class="form-input" #email placeholder="ex: youremail@gmail.com" type="email" name="email">
+        </div>
+    
+        <div class="input-wrapper">
+            <input class="form-input" #password placeholder="Password" type="password" name="passwd">
+        </div>
+
+        <div class="input-wrapper">
+            <input class="form-input" #rPassword placeholder="Retype Password" type="password" name="repasswd">
+        </div>
+
+        <p id="pswdNotM">{{pswNotMatch}}</p>
+        <button class="register-btn" id="register" (click)="register(username.value, email.value, password.value, rPassword.value)">Register</button>
+    </div>
+</div>

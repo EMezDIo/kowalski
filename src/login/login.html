@@ -1,0 +1,28 @@
+<div class="wrapper">
+    <div class="registration-box">
+        <h2 class="form-title">Login</h2>
+
+        <div class="input-wrapper">
+            <input class="form-input" #username placeholder="Username" type="text" name="usrname">
+        </div>
+    
+        <div class="input-wrapper">
+            <input class="form-input" #password placeholder="Password" type="password" name="passwd">
+        </div>
+
+        @if (loginErrorMsg() !== '') {
+            <p id="loginError" style="color: red;">{{ loginErrorMsg() }}</p>
+        }
+        @else {
+            @if (loginErrorMsg() !== 'Contul nu a fost gasit') {
+                <p id="loginError" style="color: red;">{{ loginErrorMsg() }}</p>
+                
+            }
+        }
+        
+        <button class="register-btn" id="login" (click)="login(username.value, password.value)">Login</button>
+        @if (loginErrorMsg() === 'Contul nu a fost gasit') {
+            <button class="register-btn" id="register" (click)="register()">Register</button>
+        }
+    </div>
+</div>
