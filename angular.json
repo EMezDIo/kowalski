@@ -70,7 +70,10 @@
               "buildTarget": "FrontEND-apl:build:development"
             }
           },
-          "defaultConfiguration": "development"
+          "defaultConfiguration": "development",
+          "options": {
+            "allowedHosts": ["192.168.0.108", "192.168.196.167"]
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test"

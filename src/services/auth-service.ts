@@ -1,10 +1,9 @@
-import { Injectable, signal, Service } from '@angular/core';
+import { Injectable, signal } from '@angular/core';
 
 @Injectable({
     providedIn: 'root'
 })
 
-@Service()
 export class AuthService {
     isLoggedIn = signal(false);
 

@@ -4,6 +4,7 @@ import { Component, inject, signal } from '@angular/core';
 import { Router } from '@angular/router';
 
 import { AuthService } from '../services/auth-service';
+import { AppConfig } from '../../variables';
 
 
 @Component({
@@ -18,6 +19,8 @@ export class login {
   private http = inject(HttpClient);
   private router = inject(Router);
   private authService = inject(AuthService);
+  private appConfig = new AppConfig();
+
 
 
   loginErrorMsg = signal('');
@@ -30,7 +33,9 @@ export class login {
       password: psw
     };
     this.loginErrorMsg.set('');
-    const backendURL = 'http://localhost:3000/api/login';
+    const backendURL = 'http://' + this.appConfig.BACKEND_IP + ':' + this.appConfig.BACKEND_PORT + '/api/login';
+    //const backendURL = 'http://127.0.0.1:3000/api/login';
+    console.log(backendURL);
     this.http.post(backendURL, credentials).subscribe({
       next:(response:any)=>{
         console.log("logged in successfully");
